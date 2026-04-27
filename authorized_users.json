@@ -1,0 +1,18 @@
+{
+  "authorized": {
+    "8242680466": {
+      "uid": 8242680466,
+      "username": "Tahidc",
+      "first_name": "Tahiry",
+      "requested_at": "27/04/2026 08:10",
+      "total_achats": 0,
+      "total_declines": 0,
+      "last_number": null,
+      "last_activity": null,
+      "approved_at": "27/04/2026 08:11"
+    }
+  },
+  "pending": {},
+  "banned": {},
+  "restricted": {}
+}
